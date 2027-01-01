@@ -1,15 +1,5 @@
 # 🛍️ NovaMart — Premium Responsive E-commerce Website
 
-<p align="center">
-  <strong>A modern, elegant and responsive e-commerce frontend experience.</strong>
-</p>
-
-<p align="center">
-  🌿 Forest Green • 🤍 Warm Cream • ✨ Muted Gold
-</p>
-
----
-
 ## 🌟 Overview
 
 **NovaMart** is a modern and responsive e-commerce frontend designed to provide customers with a smooth, elegant and user-friendly online shopping experience.
