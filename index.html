@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaMart — Everything, beautifully found</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">A BETTER WAY TO SHOP <span>✦</span> FREE SHIPPING ON ORDERS OVER $75 <span>✦</span> EASY RETURNS</div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">N.</span> NOVA<span>MART</span></a>
+    <nav id="nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact / Cabasho</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search" id="search-toggle">⌕</button>
+      <button class="cart-btn" id="cart-open">Bag <span id="cart-count">0</span></button>
+      <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> YOUR EVERYDAY, UPGRADED</div>
+        <h1>Find your next<br><em>everyday essential.</em></h1>
+        <p>A world of style, smart technology and everyday essentials—carefully brought together, so finding what you love feels effortless.</p>
+        <a href="#shop" class="primary-btn">Shop the collection <span>↗</span></a>
+        <div class="hero-proof"><div class="avatars">● ● ●</div><span><strong>10,000+</strong> happy shoppers</span><span class="rating">★★★★★</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="floating-note"><span class="note-icon">✦</span><div><strong>Curated for you</strong><small>Style meets everyday value</small></div></div>
+        <div class="hero-tag">THE NOVAMART EDIT<br><strong>GOOD TASTE. GREAT FINDS.</strong></div>
+      </div>
+    </section>
+    <section class="trust-strip">
+      <div><span>↗</span> Curated quality</div><div><span>♧</span> Easy, secure checkout</div><div><span>◇</span> Customer-first service</div><div><span>↺</span> Simple returns</div>
+    </section>
+    <section class="section categories-section">
+      <div class="section-heading"><div><div class="eyebrow">EXPLORE THE STORE</div><h2>Made for every <em>part of life</em></h2></div><a href="#shop" class="text-link">View all products ↗</a></div>
+      <div class="category-grid" id="categories"></div>
+    </section>
+    <section class="shop-section" id="shop">
+      <div class="section-heading"><div><div class="eyebrow">THE CUSTOMER FAVORITES</div><h2>Discover the <em>edit</em></h2><p class="muted">Explore standout products and useful essentials across our most-loved collections.</p></div></div>
+      <div class="shop-controls"><div class="filters" id="filters"><button class="filter active" data-filter="All">All items</button></div><div class="search-wrap"><input id="search" type="search" placeholder="Search products..."><select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
+      <div class="product-grid" id="products"></div>
+      <div class="empty-state" id="empty" hidden>No products found. Try another search or category.</div>
+    </section>
+    <section class="promo">
+      <div><div class="eyebrow">THE ART OF EVERYDAY SHOPPING</div><h2>Small upgrades.<br>Big everyday joy.</h2><p>Make everyday a little more extraordinary.</p><a href="#shop" class="light-btn">Shop the collection ↗</a></div>
+      <div class="promo-art"><div class="sun"></div><div class="promo-shape shape-one"></div><div class="promo-shape shape-two"></div><span>THE NOVAMART EDIT</span></div>
+    </section>
+    <section class="section about-section" id="about">
+      <div class="about-art"><div class="about-card">N<span>✦</span><small>Better everyday shopping.</small></div></div>
+      <div class="about-copy"><div class="eyebrow">OUR STORY</div><h2>One destination.<br><em>Endless discovery.</em></h2><p>NovaMart brings a wide world of products together in one convenient place. From fashion and electronics to home essentials, beauty, sports and more, we make it easier to find the right thing for your life.</p><p>Our goal is simple: a smooth shopping experience, a thoughtfully organized collection, and customer service that puts you first.</p><a href="#contact" class="text-link">Get to know us ↗</a></div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div class="contact-info"><div class="eyebrow">WE’RE HERE TO HELP</div><h2>Questions?<br><em>Let’s talk.</em></h2><p>Need help with an order, a product or anything else? Send us a message and our team will get back to you.</p><div class="contact-detail"><span>✉</span><div><small>Email us</small><strong>hello@novamart.com</strong></div></div><div class="contact-detail"><span>✆</span><div><small>WhatsApp</small><strong><a class="wa-link" target="_blank" rel="noopener"></a></strong></div></div><div class="contact-detail"><span>◷</span><div><small>Support hours</small><strong>Mon – Sat, 9am – 6pm</strong></div></div></div>
+      <form class="contact-form" id="contact-form"><label>Magacaaga (Name)<input required name="name"></label><label>Lambarkaaga (Phone)<input required type="tel" name="phone" placeholder="061 XXX XXXX"></label><label>Nooca fariinta<select name="topic"><option>Cabasho (Complaint)</option><option>Order support</option><option>Su'aal guud</option><option>Returns & refunds</option></select></label><label>Fariintaada<textarea required name="message" rows="4" placeholder="Noo sheeg dhibka..."></textarea></label><button class="primary-btn" type="submit">U dir WhatsApp</button><p class="form-note">WhatsApp ayaa furmaya; halkaas riix "Send".</p></form>
+    </section>
+  </main>
+  <footer><a class="logo" href="#home"><span class="logo-mark">N.</span> NOVA<span>MART</span></a><p>Everything you love, all in one place.</p><div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#contact">Contact</a></div><small>© 2026 NovaMart. Demo storefront.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer"><div class="drawer-head"><h3>Your shopping bag</h3><button id="cart-close">✕</button></div><div id="cart-items" class="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><button class="primary-btn checkout" id="checkout">Continue to checkout <span>↗</span></button><small>Lacagta: EVC Plus, Zaad, Sahal ama Cash.</small></div></aside>
+  <dialog class="pay" id="pay"><form id="pay-form"><h3>Dooro habka lacag bixinta</h3><p>Wadarta: <strong id="pay-total"></strong></p>
+<label><input type="radio" name="method" value="EVC Plus" checked> EVC Plus</label><label><input type="radio" name="method" value="Zaad"> Zaad</label><label><input type="radio" name="method" value="Sahal"> Sahal</label><label><input type="radio" name="method" value="Cash on delivery"> Cash (markaad alaabta hesho)</label>
+<p id="pay-help"></p><input required name="name" placeholder="Magacaaga"><input required name="phone" type="tel" placeholder="Lambarkaaga"><input required name="address" placeholder="Goobta laguu keenayo">
+<button class="primary-btn" type="submit">Dalabka u dir WhatsApp</button><button type="button" id="pay-close">Ka noqo</button></form></dialog>
+  <a class="wa-float" id="wa-float" target="_blank" rel="noopener">WhatsApp</a>
+  <div class="toast" id="toast">Added to your bag</div>
+  <script src="script.js"></script>
+</body>
+</html>
