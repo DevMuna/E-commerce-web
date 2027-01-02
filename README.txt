@@ -1,15 +1,5 @@
 # 🛍️ NovaMart — Premium Responsive E-commerce Website
 
-<p align="center">
-  <strong>A modern, elegant and responsive e-commerce frontend experience.</strong>
-</p>
-
-<p align="center">
-  🌿 Forest Green • 🤍 Warm Cream • ✨ Muted Gold
-</p>
-
----
-
 ## 🌟 Overview
 
 **NovaMart** is a modern and responsive e-commerce frontend designed to provide customers with a smooth, elegant and user-friendly online shopping experience.
@@ -144,3 +134,17 @@ Planned possibilities for future development:
 💻 Computer Science Student | Frontend Developer
 
 Passionate about building modern, responsive and user-friendly web experiences.
+
+## 📄 License
+
+This project is developed for educational and portfolio purposes.
+
+---
+
+<p align="center">
+  🌿 <strong>NovaMart</strong>
+  <br/>
+  <em>Style. Quality. Convenience.</em>
+  <br/><br/>
+  ⭐ If you like this project, consider giving the repository a star!
+</p>
