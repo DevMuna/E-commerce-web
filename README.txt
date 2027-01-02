@@ -144,17 +144,3 @@ Planned possibilities for future development:
 💻 Computer Science Student | Frontend Developer
 
 Passionate about building modern, responsive and user-friendly web experiences.
-
-## 📄 License
-
-This project is developed for educational and portfolio purposes.
-
----
-
-<p align="center">
-  🌿 <strong>NovaMart</strong>
-  <br/>
-  <em>Style. Quality. Convenience.</em>
-  <br/><br/>
-  ⭐ If you like this project, consider giving the repository a star!
-</p>
